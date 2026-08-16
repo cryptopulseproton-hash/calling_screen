@@ -1,0 +1,29 @@
+name: secure_p2p_mesh
+description: A premium decentralized serverless P2P communication platform.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  
+  # P2P অডিও, ভিডিও এবং মেসেজ চ্যানেল
+  flutter_webrtc: ^0.12.0
+  
+  # ফোনকে সার্ভার বানিয়ে ডাটা সেভ রাখার জন্য (Local Encryption DB)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # নিরাপদ এবং ট্র্যাকিংহীন গুগল ব্যানার অ্যাডের জন্য
+  google_mobile_ads: ^5.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
